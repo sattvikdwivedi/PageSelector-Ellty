@@ -1,0 +1,128 @@
+.detail-view-container {
+  width: 100%;
+  max-width: 400px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  padding: 24px;
+}
+
+.detail-view-header {
+  margin-bottom: 20px;
+}
+
+.detail-view-back {
+  background: none;
+  border: none;
+  color: #3b82f6;
+  font-size: 14px;
+  cursor: pointer;
+  padding: 4px 0;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.detail-view-back:hover {
+  color: #2563eb;
+}
+
+.detail-all-pages {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  background-color: #f9fafb;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+.detail-all-pages-text {
+  font-size: 14px;
+  color: #374151;
+  font-weight: 400;
+}
+
+.detail-pages-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.detail-page-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  border-radius: 8px;
+  transition: background-color 0.2s ease;
+  cursor: pointer;
+}
+
+.detail-page-item:hover {
+  background-color: #f9fafb;
+}
+
+.detail-page-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.detail-page-text {
+  font-size: 14px;
+  color: #374151;
+  font-weight: 400;
+}
+
+.notification-badge {
+  width: 36px;
+  height: 36px;
+  background: linear-gradient(135deg, #ec4899 0%, #a855f7 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.notification-badge span {
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.detail-done-button {
+  width: 100%;
+  background: linear-gradient(90deg, #fbbf24 0%, #f59e0b 100%);
+  color: #111827;
+  font-weight: 600;
+  font-size: 16px;
+  padding: 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.detail-done-button:hover {
+  background: linear-gradient(90deg, #f59e0b 0%, #d97706 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.detail-done-button:active {
+  transform: translateY(0);
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
